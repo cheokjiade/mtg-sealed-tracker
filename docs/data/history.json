@@ -178,4 +178,5 @@
 {"t":"2026-11-27T16:50:54.586Z","shop":"amazon","url":"https://www.amazon.com/dp/B0HR7P3T9Y","price":217.91,"inStock":true},
 {"t":"2026-11-27T16:50:54.586Z","shop":"amazon","url":"https://www.amazon.com/dp/B0HRX7NV1B","price":55.4,"inStock":true},
 {"t":"2026-11-28T15:42:59.827Z","shop":"amazon","url":"https://www.amazon.com/dp/B0HR7P3T9Y","price":212.8,"inStock":true},
-{"t":"2026-11-28T15:42:59.827Z","shop":"amazon","url":"https://www.amazon.com/dp/B0HRX7NV1B","price":55.4,"inStock":false}]
+{"t":"2026-11-28T15:42:59.827Z","shop":"amazon","url":"https://www.amazon.com/dp/B0HRX7NV1B","price":55.4,"inStock":false},
+{"t":"2026-11-28T23:46:50.512Z","shop":"cardboard","url":"https://cardboard.sg/collections/star-trek/products/mtg-trk-bmb-en","price":125,"inStock":true}]
