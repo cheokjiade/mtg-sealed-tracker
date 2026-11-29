@@ -179,4 +179,10 @@
 {"t":"2026-11-27T16:50:54.586Z","shop":"amazon","url":"https://www.amazon.com/dp/B0HRX7NV1B","price":55.4,"inStock":true},
 {"t":"2026-11-28T15:42:59.827Z","shop":"amazon","url":"https://www.amazon.com/dp/B0HR7P3T9Y","price":212.8,"inStock":true},
 {"t":"2026-11-28T15:42:59.827Z","shop":"amazon","url":"https://www.amazon.com/dp/B0HRX7NV1B","price":55.4,"inStock":false},
-{"t":"2026-11-28T23:46:50.512Z","shop":"cardboard","url":"https://cardboard.sg/collections/star-trek/products/mtg-trk-bmb-en","price":125,"inStock":true}]
+{"t":"2026-11-28T23:46:50.512Z","shop":"cardboard","url":"https://cardboard.sg/collections/star-trek/products/mtg-trk-bmb-en","price":125,"inStock":true},
+{"t":"2026-11-29T20:43:00.800Z","shop":"cardboard","url":"https://cardboard.sg/collections/star-trek/products/mtg-trk-pbb-en","price":195,"inStock":true},
+{"t":"2026-11-29T20:43:00.800Z","shop":"cardboard","url":"https://cardboard.sg/collections/star-trek/products/mtg-star-trek-commander-deck-federation-fleet","price":80,"inStock":true},
+{"t":"2026-11-29T20:43:00.800Z","shop":"cardboard","url":"https://cardboard.sg/collections/star-trek/products/mtg-star-trek-commander-deck-landing-party","price":90,"inStock":true},
+{"t":"2026-11-29T20:43:00.800Z","shop":"cardboard","url":"https://cardboard.sg/collections/star-trek/products/mtg-star-trek-commander-deck-klingon-fury","price":75,"inStock":true},
+{"t":"2026-11-29T20:43:00.800Z","shop":"cardboard","url":"https://cardboard.sg/collections/star-trek/products/mtg-trk-bmb-en","price":135,"inStock":true},
+{"t":"2026-11-29T20:43:00.800Z","shop":"cardboard","url":"https://cardboard.sg/collections/star-trek/products/mtg-trk-prk-en","price":45,"inStock":true}]
