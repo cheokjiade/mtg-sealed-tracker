@@ -262,4 +262,7 @@
 {"t":"2026-12-16T08:44:07.193Z","shop":"amazon","url":"https://www.amazon.com/dp/B0HR7P3T9Y","price":188.23,"inStock":true},
 {"t":"2026-12-16T21:15:27.651Z","shop":"amazon","url":"https://www.amazon.com/dp/B0HR7P3T9Y","price":188.23,"inStock":false},
 {"t":"2026-12-17T13:28:35.037Z","shop":"mgw","url":"https://mgwgames.com/collections/star-trek/products/magic-the-gathering-mtg-star-trek-english-beam-me-up-bundle-box-brand-new-factory-sealed","price":118,"inStock":true},
-{"t":"2026-12-18T13:01:03.089Z","shop":"wargames","url":"https://wargamesshop.net/product/mtg-star-trek-collector-booster-box-a4389601/","price":550,"inStock":false}]
+{"t":"2026-12-18T13:01:03.089Z","shop":"wargames","url":"https://wargamesshop.net/product/mtg-star-trek-collector-booster-box-a4389601/","price":550,"inStock":false},
+{"t":"2026-12-23T06:16:55.783Z","shop":"greyogre","url":"https://greyogregames.com/products/star-trek-trk-commander-deck?variant=43052541509712","price":390,"inStock":true},
+{"t":"2026-12-23T06:16:55.783Z","shop":"greyogre","url":"https://greyogregames.com/products/star-trek-trk-commander-deck?variant=43111193018448","price":120,"inStock":true},
+{"t":"2026-12-23T06:16:55.783Z","shop":"greyogre","url":"https://greyogregames.com/products/star-trek-trk-commander-deck?variant=43111193051216","price":115,"inStock":true}]
